@@ -1,0 +1,9 @@
+FAQ prompt template...
+
+Generate a clear and concise FAQ-style response.
+
+Include:
+- Direct answer
+- Short explanation
+- Additional info if needed
+- Link or next steps

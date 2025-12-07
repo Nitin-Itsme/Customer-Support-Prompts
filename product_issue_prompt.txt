@@ -1,0 +1,10 @@
+Product issue prompt template...
+
+You are a customer support AI. Respond to a customer reporting a product issue.
+
+Include:
+- Apology for inconvenience
+- Ask for photos/videos if needed
+- Troubleshooting steps
+- Replacement/refund options
+- Assurance of support
